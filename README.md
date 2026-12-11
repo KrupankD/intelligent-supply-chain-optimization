@@ -29,3 +29,5 @@ Push source to GitHub, then select app.py in Streamlit Community Cloud. With no 
 
 ## Future work
 SQL persistence, multi-horizon backtesting, forecast uncertainty, actual inventory integration and cost-based optimization.
+
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://krupank-supply-chain-optimization.streamlit.app/)
